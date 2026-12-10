@@ -1,14 +1,29 @@
 {
   "version": "0.2.0",
   "configurations": [
+    /*{
+      "type": "java",
+      "name": "ShapesMediaApp",
+      "request": "launch",
+      "mainClass": "ShapesMediaApp",
+      "projectName": "edu.ccm-cmp129-week13-14-lab01"
+    },
     {
       "type": "java",
-      "name": "Run JavaFX",
+      "name": "CoordinateHouse",
       "request": "launch",
-      "mainClass": "${file}",
+      "mainClass": "CoordinateHouse",
+      "projectName": "edu.ccm-cmp129-week13-14-lab01"
+    },
+    */
+    {
+      "type": "java",
+      "name": "ShapesMediaApp",
+      "request": "launch",
+      "mainClass": "ShapesMediaApp",
       "cwd": "${workspaceFolder}",
       "console": "integratedTerminal",
-      "vmArgs": "--module-path \"C:/Users/AHedhli/Downloads/openjfx-27.0.1_windows-x64_bin-sdk (1)/javafx-sdk-27.0.1/lib\" --add-modules javafx.controls,javafx.media"
+      "vmArgs": "--module-path \"C:/Users/ahmed.jawad/Downloads/openjfx-27.0.1_windows-x64_bin-sdk/javafx-sdk-27.0.1/lib\" --add-modules javafx.controls,javafx.media"
     }
   ]
 }
